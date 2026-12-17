@@ -1,0 +1,27 @@
+name: Report a bug
+description: Tell us what went wrong and how to reproduce it.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Leave out API keys, tokens, passwords, personal data and full logs.
+        For security problems, [report the vulnerability privately](https://github.com/survivalservers/studio-samples/security/advisories/new) instead.
+  - type: input
+    id: version
+    attributes:
+      label: Version and environment
+      description: Which release or commit did you use, and on which operating system?
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Use made-up names and placeholders for private values.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened?
+      description: If an error appeared, include only the relevant line with private values removed.
+    validations:
+      required: true
